@@ -1,0 +1,20 @@
+{
+  "name": "momwire",
+  "package": "momwire",
+  "version": "1.0.0",
+  "title": "مكتبة momwire — مكتبة momwire للغة APL للغة APL",
+  "description": "مكتبة momwire للغة APL. كلمات عربية للغة APL تلف حزمة momwire.",
+  "entry": "momwire_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "momwire"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "momwire"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-momwire"
+}
