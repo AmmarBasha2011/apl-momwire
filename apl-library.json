@@ -3,7 +3,7 @@
  "package": "momwire",
  "version": "1.0.0",
  "title": "مكتبة momwire للغة APL",
- "description": "مكتبة momwire للغة APL. كلمات عربية للغة APL تلف حزمة momwire.",
+ "description": "محاكاة الهوائيات بطريقة العزوم بأسماء عربية: الكتل المصفوفية وإحصاءاتها.",
  "entry": "momwire_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
